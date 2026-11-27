@@ -1,0 +1,13 @@
+fichier,texte_reference,categorie,condition
+01_attestation.mp4,"Bonjour, je voudrais une attestation de scolarité pour compléter mon dossier de demande de visa. Pouvez-vous me dire quand elle sera prête ?",attestation,calme
+02_attestation.mp4,"J'ai besoin d'un certificat de présence pour mon stage d'été, est-ce que je peux le récupérer demain au service de scolarité ?",attestation,calme
+03_releve_notes.mp4,"Bonjour, je souhaite obtenir mon relevé de notes du premier semestre de la deuxième année mathématiques informatique.",releve_notes,calme
+04_releve_notes.mp4,Est-ce que le relevé de notes de la session de rattrapage est disponible ? J'en ai besoin pour mon dossier de master.,releve_notes,calme
+05_inscription.mp4,Je voudrais savoir quels documents il faut fournir pour ma réinscription en deuxième année à la faculté des sciences.,inscription,calme
+06_inscription.mp4,La date limite d'inscription administrative est-elle prolongée ? Je n'ai pas encore payé les frais.,inscription,calme
+07_bourse.mp4,"Bonjour, je n'ai pas encore reçu ma bourse du mois d'octobre, à qui dois-je m'adresser pour vérifier mon dossier ?",bourse,calme
+08_bourse.mp4,Je voudrais déposer une demande de bourse universitaire. Quelles sont les conditions et la date limite de dépôt ?,bourse,calme
+09_reclamation.mp4,"Je veux déposer une réclamation concernant ma note de base de données, je pense qu'il y a une erreur de correction.",reclamation,bruit
+10_reclamation.mp4,"Mon nom ne figure pas sur la liste des admis alors que j'ai validé toutes mes matières, je demande une vérification.",reclamation,bruit
+11_rendez_vous.mp4,Je voudrais prendre un rendez-vous avec le chef de département mercredi matin pour parler de mon orientation.,rendez_vous,rapide
+12_rendez_vous.mp4,Est-ce possible de fixer un rendez-vous avec le responsable de la scolarité cette semaine ? C'est assez urgent.,rendez_vous,rapide

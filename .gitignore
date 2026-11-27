@@ -1,0 +1,17 @@
+# Environnement virtuel (se recr?e avec requirements.txt)
+venv/
+
+# Fichiers temporaires de l'interface
+tmp/
+
+# Fichiers g?n?r?s par Python
+__pycache__/
+*.pyc
+
+# Classifieur sauvegard? (se recr?e avec train_classifier.py)
+models/*.joblib
+
+# Divers
+.vscode/
+.DS_Store
+tmp_test.wav
